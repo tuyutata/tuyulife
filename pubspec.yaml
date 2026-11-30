@@ -1,7 +1,7 @@
 name: tuyulife
 description: TuyuLife independent iOS and Android application.
 publish_to: "none"
-# iOS 与 Android 的正式首版从 1.0.0 起步；后续分别按自身正式 Release 递增。
+# iOS 与 Android 的正式首版从 1.0.0 起步；后续分别按自身正式 Release 递增。 / Initial iOS and Android production releases start at 1.0.0; each subsequently increments from its own production Release.
 version: 1.0.0+1
 
 environment:

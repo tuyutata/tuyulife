@@ -1,11 +1,11 @@
-// 显示途遇生活系统工程的接入状态与首页说明。
+// 显示途遇生活系统工程的接入状态与首页说明。 / Display TuyuLife project integration status and home-page explanations.
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:tuyulife/app/app_scope.dart';
 import 'package:tuyulife/l10n/app_localizations.dart';
 
-/// 首个系统工程页面只陈述真实接入状态，不提前伪造生活业务功能。
+/// 首个系统工程页面只陈述真实接入状态，不提前伪造生活业务功能。 / The first system-project page states only actual integration status, without pretending future life-business functionality already exists.
 class TuyuLifeHomePage extends StatelessWidget {
   const TuyuLifeHomePage({super.key});
 

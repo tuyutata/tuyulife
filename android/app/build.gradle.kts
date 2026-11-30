@@ -1,11 +1,11 @@
-// 配置途遇生活Android应用身份、Flutter编译和按语言生成的安装名称资源。
+// 配置途遇生活Android应用身份、Flutter编译和按语言生成的安装名称资源。 / Configure TuyuLife Android application identity, Flutter compilation, and language-specific installation-name resources.
 
 import groovy.json.JsonSlurper
 import java.util.Properties
 
 plugins {
     id("com.android.application")
-    // AGP提供内置Kotlin；Flutter插件在Android插件之后应用。
+    // AGP提供内置Kotlin；Flutter插件在Android插件之后应用。 / AGP provides built-in Kotlin; apply the Flutter plugin after the Android plugin.
     id("dev.flutter.flutter-gradle-plugin")
 }
 
@@ -29,7 +29,7 @@ android {
     }
 
     defaultConfig {
-        // 途遇生活保持独立应用标识，不与途遇共用安装数据。
+        // 途遇生活保持独立应用标识，不与途遇共用安装数据。 / TuyuLife retains an independent application identifier and does not share installation data with other Tuyu applications.
         applicationId = "com.tuyulife"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
@@ -41,7 +41,7 @@ android {
 
     buildTypes {
         release {
-            // 只生成未签名候选；正式版由TuyuLife Release流程签名。
+            // 只生成未签名候选；正式版由TuyuLife Release流程签名。 / Generate only unsigned candidates; the TuyuLife Release flow signs production releases.
             signingConfig = null
         }
     }
@@ -54,11 +54,11 @@ kotlin {
 }
 
 flutter {
-    // Android Gradle根不经过符号链接，Flutter根仍使用当前任务缓存视图。
+    // Android Gradle根不经过符号链接，Flutter根仍使用当前任务缓存视图。 / The Android Gradle root uses no symlink; the Flutter root still uses the current task's cached view.
     source = System.getenv("TUYULIFE_PROJECT_ROOT") ?: "../.."
 }
 
-// 安装名称读取现有产品语言资源，生成物仅写入当前平台的产品构建目录。
+// 安装名称读取现有产品语言资源，生成物仅写入当前平台的产品构建目录。 / Read installation names from existing product language resources; generated output stays in the current platform's product build directory.
 // AGP 9 consumes generated resources through a typed task output.
 abstract class GenerateAppNameResources : DefaultTask() {
     @get:org.gradle.api.tasks.OutputDirectory

@@ -1,4 +1,4 @@
-// 提供途遇生活界面的英文文案。
+// 提供途遇生活界面的英文文案。 / Provide English text for the TuyuLife interface.
 
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;

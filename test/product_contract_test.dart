@@ -1,4 +1,4 @@
-// 核对途遇生活的产品身份、多语言安装名称和HTTPS入口约束。
+// 核对途遇生活的产品身份、多语言安装名称和HTTPS入口约束。 / Check TuyuLife product identity, multilingual installation names, and HTTPS entry-point constraints.
 
 import 'dart:convert';
 import 'dart:io';

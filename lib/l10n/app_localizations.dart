@@ -1,4 +1,4 @@
-// 声明途遇生活本地化文案接口及Flutter语言加载。
+// 声明途遇生活本地化文案接口及Flutter语言加载。 / Declare TuyuLife localization interfaces and Flutter language loading.
 
 import 'dart:async';
 
@@ -103,25 +103,25 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In zh, this message translates to:
-  /// **'途遇生活'**
+  /// **'途遇生活'** / TuyuLife
   String get appName;
 
   /// No description provided for @frameworkTitle.
   ///
   /// In zh, this message translates to:
-  /// **'途遇生活系统工程'**
+  /// **'途遇生活系统工程'** / TuyuLife system project
   String get frameworkTitle;
 
   /// No description provided for @frameworkReady.
   ///
   /// In zh, this message translates to:
-  /// **'iOS、Android 基础框架已接入，生活业务模块将在后续步骤按技术文档实现。'**
+  /// **'iOS、Android 基础框架已接入，生活业务模块将在后续步骤按技术文档实现。'** / The iOS and Android foundations are integrated. Life-business modules will be implemented in later steps according to technical documentation.
   String get frameworkReady;
 
   /// No description provided for @frameworkUnavailable.
   ///
   /// In zh, this message translates to:
-  /// **'基础框架当前不可用。'**
+  /// **'基础框架当前不可用。'** / The foundation is currently unavailable.
   String get frameworkUnavailable;
 }
 

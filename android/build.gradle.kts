@@ -1,4 +1,4 @@
-// 统一Android插件与仓库配置，并设置各模块的源码外构建目录。
+// 统一Android插件与仓库配置，并设置各模块的源码外构建目录。 / Unify Android plugin and repository configuration and place module build directories outside the source tree.
 
 buildscript {
     repositories {
@@ -18,7 +18,7 @@ allprojects {
     }
 }
 
-// 构建输出由TuyuLife产品变量指定；普通开发和CI均可直接使用源码外目录。
+// 构建输出由TuyuLife产品变量指定；普通开发和CI均可直接使用源码外目录。 / The TuyuLife product variable specifies build output; ordinary development and CI can both use directories outside the source tree directly.
 val productBuildValue = System.getenv("TUYULIFE_BUILD_DIR")
     ?.takeIf { it.isNotBlank() }
     ?: "${System.getProperty("java.io.tmpdir")}/tuyulife/android"

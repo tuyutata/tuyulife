@@ -1,4 +1,4 @@
-// 初始化途遇生活iOS宿主，并向隐式Flutter引擎登记插件。
+// 初始化途遇生活iOS宿主，并向隐式Flutter引擎登记插件。 / Initialize the TuyuLife iOS host and register plugins with the implicit Flutter engine.
 
 import Flutter
 import UIKit

@@ -1,4 +1,4 @@
-// 保留途遇生活iOS宿主的XCTest入口，当前示例测试为空。
+// 保留途遇生活iOS宿主的XCTest入口，当前示例测试为空。 / Retain the TuyuLife iOS host XCTest entry point; the current example test is empty.
 
 import Flutter
 import UIKit

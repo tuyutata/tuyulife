@@ -1,4 +1,4 @@
-// 装配途遇生活Android工程，读取Flutter插件并登记应用模块。
+// 装配途遇生活Android工程，读取Flutter插件并登记应用模块。 / Assemble the TuyuLife Android project, load Flutter plugins, and register the application module.
 
 import groovy.json.JsonSlurper
 
@@ -24,8 +24,8 @@ pluginManagement {
     }
 }
 
-// 产品自己的Flutter插件清单来自当前Flutter根；Gradle从真实android根执行，
-// 缓存视图不再以跨根设置脚本改变Gradle根身份。
+// 产品自己的Flutter插件清单来自当前Flutter根；Gradle从真实android根执行， / The product's own Flutter plugin manifest comes from the current Flutter root; Gradle executes from the actual android root,
+// 缓存视图不再以跨根设置脚本改变Gradle根身份。 / and the cached view no longer changes Gradle-root identity through cross-root settings scripts.
 val flutterProjectRoot = System.getenv("TUYULIFE_PROJECT_ROOT")
     ?.let { java.io.File(it) }
     ?: settingsDir.parentFile

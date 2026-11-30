@@ -1,11 +1,11 @@
-// 配置途遇生活应用主题、本地化和首页，解析设备语言。
+// 配置途遇生活应用主题、本地化和首页，解析设备语言。 / Configure TuyuLife themes, localization, and home page, resolving the device language.
 
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:tuyulife/home_page.dart';
 import 'package:tuyulife/l10n/app_localizations.dart';
 
-/// 中文、英文之外统一回退简体中文，避免由平台默认规则选择错误语言。
+/// 中文、英文之外统一回退简体中文，避免由平台默认规则选择错误语言。 / All languages other than Chinese and English fall back to Simplified Chinese, preventing incorrect platform-default language selection.
 Locale resolveTuyuLifeLocale(
   Locale? locale,
   Iterable<Locale> supportedLocales,
@@ -14,7 +14,7 @@ Locale resolveTuyuLifeLocale(
   return const Locale('zh');
 }
 
-/// 途遇生活独立应用入口。
+/// 途遇生活独立应用入口。 / Independent TuyuLife application entry point.
 class TuyuLifeApp extends StatelessWidget {
   const TuyuLifeApp({this.locale, super.key});
 
